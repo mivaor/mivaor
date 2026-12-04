@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=¡Hola,%20soy%20mivosH!%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20de%20Apps%20Junior%20📱&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=¡Hola,%20soy%20Michel!%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20de%20Apps%20Junior%20📱&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Desarrollador+de+Apps+Junior+%F0%9F%93%B1;Becario+en+Laboratori+Anal%C3%ADtic+Valls+%F0%9F%A7%AA;Becario+en+Laboratoris+Isbo+%F0%9F%94%AC;20+a%C3%B1os+y+muchas+ganas+de+aprender+%F0%9F%9A%80" alt="Typing SVG" />
